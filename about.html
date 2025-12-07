@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — Krishna Pharmacy</title>
+  <link rel="icon" type="image/png" href="images/9.png">
+
+  <meta name="description" content="About Krishna Pharmacy — trusted rural pharmacy run by Vinay Yadav. Genuine medicines, affordable prices, home delivery within 5 km.">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Serif+Devanagari:wght@700&display=swap" rel="stylesheet">
+  <style>
+:root{
+  --gold:#d4af37;
+  --ink:#0f172a;
+  --brand:#003087;
+  --soft:#f1f5f9;
+  --muted:#64748b;
+  --glass: rgba(255,255,255,.06);
+  --max:1200px;
+
+  --reveal-translate: 40px;
+  --reveal-duration: .65s;
+  --reveal-ease: cubic-bezier(.2,.9,.2,1);
+}
+
+/* RESET */
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:'Inter',system-ui;color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block;height:auto}
+
+/* ==================== HEADER – NOW FULLY SAFE ==================== */
+.nav-wrap{
+  max-width:1400px;margin:0 auto;padding:16px 16px;
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;
+  border-bottom:1px solid #e7e7e7;background:#fff;position:sticky;top:0;z-index:60;
+}
+.brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.brand img{height:56px;border-radius:12px;border:2px solid var(--gold)}
+.brand h1{font-size:20px;font-weight:800}
+.brand p{font-size:13px;color:var(--muted)}
+.quick-actions{display:flex;gap:10px;flex-shrink:0}
+.qa-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:10px;color:#fff;font-weight:700;font-size:14.5px}
+
+/* ==================== HERO ==================== */
+.hero{
+  background:linear-gradient(120deg,#020617,#003087);color:#fff;padding:72px 16px
+}
+.hero .inner{
+  max-width:var(--max);margin:0 auto;
+  display:grid;grid-template-columns:1fr 360px;gap:32px;align-items:center
+}
+.hero h2{font-size:34px;line-height:1.05;margin-bottom:8px}
+.hero p{color:#e6eaf3;font-size:16px;margin-bottom:14px}
+.hero .tag{font-family:'Noto Serif Devanagari',serif;color:var(--gold);font-size:20px;margin-bottom:8px}
+.hero-card{
+  background:var(--glass);padding:20px;border-radius:18px;
+  border:1px solid rgba(255,255,255,.14);box-shadow:0 18px 50px rgba(0,0,0,.28)
+}
+
+/* ==================== MAIN LAYOUT – FIXED ==================== */
+main{max-width:var(--max);margin:32px auto;padding:0 16px}
+.split{
+  display:grid;
+  grid-template-columns:1fr 380px;
+  gap:32px;
+  align-items:start;
+}
+
+/* ==================== CARDS ==================== */
+.card{
+  background:#fff;border-radius:14px;padding:22px;
+  box-shadow:0 12px 30px rgba(12,24,40,.06)
+}
+
+/* Owner */
+.owner{display:grid;grid-template-columns:140px 1fr;gap:18px;align-items:center}
+.owner .photo{width:140px;height:140px;border-radius:12px;overflow:hidden;border:2px solid #eee}
+
+/* Badges, Services, Trust */
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.badge{background:#fff;padding:10px 12px;border-radius:12px;border:1px solid rgba(0,0,0,.04);font-weight:700;font-size:13px}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.service{background:var(--soft);padding:14px;border-radius:12px;text-align:center;font-weight:700}
+.service i{margin-bottom:8px;color:var(--gold);font-size:20px}
+.trust-list{display:grid;gap:12px}
+.trust-item{display:flex;gap:12px;align-items:center;background:#fff;padding:12px;border-radius:12px;border:1px solid rgba(0,0,0,.04)}
+.trust-item i{color:var(--gold);min-width:28px;font-size:20px;text-align:center}
+
+/* CTA & Footer */
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px;justify-content:center}
+.btn{padding:12px 18px;border-radius:10px;font-weight:800;display:flex;align-items:center;gap:10px;color:#fff}
+.btn-call{background:#e11d48}
+.btn-wa{background:#22c55e}
+footer{background:#020617;color:#fff;padding:36px 16px;border-radius:12px;margin-top:32px}
+.foot-inner{max-width:1200px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;}
+
+/* ==================== REVEAL ANIMATION ==================== */
+.reveal{opacity:0;transform:translateY(var(--reveal-translate));
+  transition:opacity var(--reveal-duration) var(--reveal-ease),
+  transform var(--reveal-duration) var(--reveal-ease);visibility:hidden}
+.reveal.active{opacity:1;transform:translateY(0);visibility:visible}
+
+/* ==================== RESPONSIVE – ZERO HORIZONTAL SCROLL ==================== */
+@media (max-width:1100px){
+  .hero .inner{grid-template-columns:1fr 320px}
+}
+@media (max-width:992px){
+  .hero .inner{grid-template-columns:1fr;text-align:center}
+  .hero-card{max-width:420px;margin:24px auto 0}
+  .split{grid-template-columns:1fr;gap:28px}
+}
+@media (max-width:700px){
+  .nav-wrap{flex-direction:column;gap:12px;text-align:center}
+  .quick-actions{order:-1}
+  .owner{grid-template-columns:1fr;text-align:center}
+  .owner .photo{width:120px;height:120px;margin:0 auto 12px}
+  .hero{padding:56px 16px}
+  .hero h2{font-size:28px}
+}
+@media (max-width:480px){
+  .brand img{height:48px}
+  .brand h1{font-size:19px}
+  .qa-btn{padding:9px 12px;font-size:14px}
+  .services{grid-template-columns:1fr 1fr}
+  .hero h2{font-size:26px}
+}
+@media (max-width:360px){
+  :root{--reveal-translate:20px}
+  .services{grid-template-columns:1fr}
+  .brand h1{font-size:18px}
+  .qa-btn{font-size:13px;padding:8px 10px}
+  .hero h2{font-size:24px}
+  .card{padding:18px}
+}
+
+/* Extra safety – never any horizontal scroll */
+body{overflow-x:hidden}
+</style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav-wrap">
+    <div class="brand">
+      <img src="images/9.png" alt="Krishna Pharmacy">
+      <div>
+        <h1>Krishna Pharmacy</h1>
+        <p>Gharhi Chhatrapati, Firozabad</p>
+      </div>
+    </div>
+
+  </header>
+
+  <!-- HERO -->
+  <section class="hero reveal">
+    <div class="inner">
+      <div>
+        <h2>About Krishna Pharmacy</h2>
+        <p class="lead">Trusted care, genuine medicines and expert guidance for the families of Garhi Chhatrapati and its nearby areas. We combine professional experience with a heart for the community.</p>
+        <div class="tag">Trusted Care • Genuine Medicines • Expert Guidance</div>
+      </div>
+
+      <aside class="hero-card">
+        <h3>Quick facts</h3>
+        <p><strong>Founded:</strong> 2025</p>
+        <p><strong>Home delivery:</strong> Within 5 km (rural area)</p>
+        <p><strong>BP &amp; Sugar check:</strong> Basic tests available at shop</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- MAIN -->
+  <main>
+    <div class="split reveal">
+
+      <!-- LEFT -->
+      <div>
+        <section class="card">
+          <h3 class="section-title">About the Owner — <span style="color:var(--brand)">Vinay Yadav</span></h3>
+          <div class="owner">
+            <div class="photo">
+              <img src="images/owner.jpg" alt="Vinay Yadav">
+            </div>
+            <div class="meta">
+              <div class="name">Vinay Yadav — D.Pharm</div>
+              <div class="qual">D. Pharma — Lingaya’s Vidyapeeth, Faridabad</div>
+              <div class="qual">Age: 27</div>
+              <div class="pill">5+ years clinical & hospital experience</div>
+              <div class="badges">
+                <div class="badge">Hospital co-owner</div>
+                <div class="badge">Experienced with emergencies</div>
+                <div class="badge">Strong network with labs & hospitals</div>
+              </div>
+            </div>
+          </div>
+          <div style="margin-top:14px;color:var(--muted)">
+            <p><strong>Professional background:</strong> Vinay brings practical, hospital-level experience to our pharmacy. He has been an active co-owner in a hospital for 5+ years — working with diverse patients, assisting in operations, coordinating with doctors and labs, and managing pharmacy operations. This gives him the knowledge and confidence to provide correct medicines and trustworthy advice to the community.</p>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:18px">
+          <h3 class="section-title">Our Story</h3>
+          <p class="lead">Krishna Pharmacy began in 2025 with a clear mission: <em>to provide genuine medicines and trusted consultancy at affordable prices for rural families.</em></p>
+          <p>In many rural areas, finding authentic medicines and reliable advice can be difficult. Krishna Pharmacy was started to bridge that gap — combining professional experience, honest pricing, and a community-first approach.</p>
+        </section>
+
+        <section class="card" style="margin-top:18px">
+          <h3 class="section-title">What We Offer</h3>
+          <div class="services">
+            <div class="service"><i class="fas fa-capsules"></i> 100% Original Medicines</div>
+            <div class="service"><i class="fas fa-hand-holding-medical"></i> Expert Medical Guidance</div>
+            <div class="service"><i class="fas fa-rupee-sign"></i> Affordable Prices</div>
+            <div class="service"><i class="fas fa-baby"></i> Baby Care Products</div>
+            <div class="service"><i class="fas fa-leaf"></i> Ayurvedic & Supplements</div>
+            <div class="service"><i class="fas fa-truck"></i> Home Delivery (5 km)</div>
+            <div class="service"><i class="fas fa-heartbeat"></i> BP & Sugar Check</div>
+            <div class="service"><i class="fas fa-first-aid"></i> First-Aid Items</div>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:18px">
+          <h3 class="section-title">Why People Trust Us</h3>
+          <div class="trust-list">
+            <div class="trust-item"><i class="fas fa-user-check"></i><div><strong>Trained pharmacist</strong> with hospital experience</div></div>
+            <div class="trust-item"><i class="fas fa-shield-alt"></i><div><strong>Genuine products</strong> — always verified</div></div>
+            <div class="trust-item"><i class="fas fa-hands-helping"></i><div><strong>Honest advice</strong> — never overselling</div></div>
+            <div class="trust-item"><i class="fas fa-network-wired"></i><div><strong>Strong network</strong> with local hospitals & labs</div></div>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:18px">
+          <h3 class="section-title">Message from Vinay</h3>
+          <p style="font-weight:700;font-size:17px">“Your health is my responsibility. I promise genuine medicines, honest advice and caring service — always.”</p>
+        </section>
+      </div>
+
+      <!-- RIGHT SIDEBAR -->
+      <aside>
+        <div class="card">
+          <h3 class="section-title">Visit / Contact</h3>
+          <p class="lead">Krishna Pharmacy</p>
+          <p><strong>Address:</strong><br>Gharhi Chhatrapati, Firozabad, UP 283203</p>
+          <p><strong>Phone:</strong><br><a href="tel:+91">+91 84331 51806</a></p>
+          <p><strong>Hours:</strong><br>8 AM – 10 PM (All 7 days)</p>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h3 class="section-title">Find us</h3>
+          <div style="border-radius:12px;overflow:hidden;border:1px solid rgba(0,0,0,.06)">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3559.482349085169!2d78.3462104!3d27.213722!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3974430a26915feb%3A0x7bda405bcfea64bb!2sKrishna%20Pharmacy!5e0!3m2!1sen!2sin!4v1701690000000"
+              width="100%" height="300" style="border:0;border-radius:12px" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+          <p style="font-size:13px;color:var(--muted);margin-top:10px">Home delivery within 5 km</p>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h3 class="section-title">Quick Notes</h3>
+          <ul style="list-style:none;margin-top:8px;color:var(--muted);line-height:1.7">
+            <li>• Genuine medicines — every batch verified</li>
+            <li>• Honest pricing — no hidden charges</li>
+            <li>• Basic BP & Sugar check at shop</li>
+            <li>• Trusted lab referrals when needed</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+
+    <!-- FINAL CTA -->
+    <div class="card reveal" style="margin-top:32px;text-align:center;padding:32px">
+      <h3 class="section-title">Need help right now?</h3>
+      <p class="lead">Call or WhatsApp — we are here for you</p>
+      <div class="cta">
+        <a href="tel:+918433151806" class="btn btn-call"><i class="fas fa-phone"></i> Call Now</a>
+        <a href="https://wa.me/918433151806" target="_blank" class="btn btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+      </div>
+    </div>
+  </main>
+
+   <footer>
+    <div class="foot-inner">
+      <div>
+        <h4 style="color:var(--gold);margin-bottom:8px;">Krishna Pharmacy</h4>
+        <p>Gharhi Chhatrapati, Firozabad<br>Open 8 AM – 10 PM (All 7 Days)</p>
+      </div>
+
+      <div>
+        <h4 style="color:var(--gold);margin-bottom:8px;">Quick Links</h4>
+        <p><a href="index.html" style="color:inherit">Home</a><br><a href="services.html" style="color:inherit">Services</a><br><a href="contact.html" style="color:inherit">Contact</a></p>
+      </div>
+
+      <div>
+        <h4 style="color:var(--gold);margin-bottom:8px;">Contact</h4>
+        <p>Phone: <a href="tel:+918433151806" style="color:inherit">+91 84331 51806</a><br></p>
+      </div>
+
+      <div>
+        <h4 style="color:var(--gold);margin-bottom:8px;">Follow</h4>
+        <p style="opacity:.95"><i class="fab fa-whatsapp"></i> <a href="https://wa.me/918433151806" style="color:inherit">WhatsApp</a></p>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:18px;color:#cbd5e1;">
+      <p>© 2025 Krishna Pharmacy — आपकी सेहत, हमारा धर्म</p>
+      <p style="font-size:13px;opacity:.9">Licensed under Uttar Pradesh State Pharmacy Council</p>
+    </div>
+  </footer>
+
+  <!-- REVEAL SCRIPT -->
+  <script>
+  (function(){
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(prefersReduced) return document.querySelectorAll('.reveal').forEach(el=>el.classList.add('active'));
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('active');
+        }
+      });
+    }, {threshold:0.1});
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  })();
+  </script>
+</body>
+</html>

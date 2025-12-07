@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Krishna Pharmacy</title>
+  <link rel="icon" type="image/png" href="images/9.png">
+
+  <meta name="description" content="Contact Krishna Pharmacy — Call, WhatsApp, Visit us in Gharhi Chhatrapati, Firozabad. Open 8 AM – 9 PM (7 days).">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Serif+Devanagari:wght@700&display=swap" rel="stylesheet">
+  <style>
+:root{
+  --gold:#d4af37;
+  --ink:#0f172a;
+  --brand:#003087;
+  --soft:#f1f5f9;
+  --muted:#64748b;
+  --glass: rgba(255,255,255,.07);
+  --max:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:'Inter',sans-serif;color:var(--ink);background:#fff;line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit;text-decoration:none}
+
+/* ==================== HEADER – SAME AS HOME & ABOUT ==================== */
+header{
+  max-width:1400px;margin:0 auto;padding:16px 16px;
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;
+  background:#fff;position:sticky;top:0;z-index:100;
+  border-bottom:1px solid #e5e7eb;box-shadow:0 4px 20px rgba(0,0,0,.06);
+}
+.brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.brand img{height:56px;border-radius:12px;border:2px solid var(--gold)}
+.brand h1{font-size:20px;font-weight:800}
+.brand p{font-size:13px;color:var(--muted)}
+.actions{display:flex;gap:10px;flex-shrink:0}
+.abtn{padding:10px 15px;border-radius:10px;color:#fff;font-weight:700;font-size:14.5px;display:flex;align-items:center;gap:7px}
+.call{background:#e11d48}
+.wa{background:#22c55e}
+
+/* ==================== HERO ==================== */
+.hero{
+  background:linear-gradient(135deg,#020617,#003087);
+  color:#fff;padding:100px 16px 80px;text-align:center
+}
+.hero-inner{max-width:900px;margin:auto}
+.hero h1{font-size:42px;font-weight:800;margin-bottom:16px}
+.hero p{font-size:20px;color:#e2e8f0;margin-bottom:24px}
+.tag{font-family:'Noto Serif Devanagari',serif;font-size:28px;color:var(--gold);margin:20px 0}
+
+/* ==================== MAIN CONTENT ==================== */
+main{max-width:var(--max);margin:40px auto;padding:0 16px}
+.grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+  gap:32px;align-items:start
+}
+.card{
+  background:#fff;border-radius:16px;padding:32px;
+  box-shadow:0 10px 30px rgba(0,0,0,.08);text-align:center
+}
+.card h3{font-size:26px;margin-bottom:16px;color:var(--ink)}
+.card p{font-size:18px;margin:12px 0}
+.icon-big{font-size:48px;color:var(--gold);margin-bottom:16px}
+.big-btn{
+  display:inline-flex;align-items:center;gap:12px;
+  padding:16px 32px;border-radius:12px;color:#fff;font-size:18px;font-weight:800;
+  margin-top:16px;box-shadow:0 8px 25px rgba(0,0,0,.2)
+}
+.map-card iframe{
+  width:100%;height:420px;border-radius:16px;border:0;
+  box-shadow:0 12px 40px rgba(0,0,0,.15)
+}
+
+/* ==================== FOOTER – EXACTLY SAME AS OTHER PAGES ==================== */
+footer{
+  background:#020617;color:#fff;padding:60px 20px 40px;
+}
+.foot-inner{
+  max-width:var(--max);margin:auto;
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;
+}
+.foot-inner h4{color:var(--gold);margin-bottom:12px}
+
+/* ==================== RESPONSIVE – 100% SAFE ==================== */
+@media (max-width:768px){
+  .hero h1{font-size:36px}
+  .hero p{font-size:18px}
+  .grid{gap:24px}
+  .card{padding:24px}
+}
+@media (max-width:480px){
+  header{padding:12px 12px}
+  .brand img{height:48px}
+  .brand h1{font-size:19px}
+  .abtn{font-size:14px;padding:9px 12px}
+  .hero{padding:80px 16px 60px}
+  .hero h1{font-size:32px}
+  .tag{font-size:24px}
+  .card{padding:20px}
+  .icon-big{font-size:42px}
+  .big-btn{padding:14px 24px;font-size:17px}
+  .map-card iframe{height:320px}
+}
+@media (max-width:360px){
+  .hero h1{font-size:28px}
+  .abtn{font-size:13px;padding:8px 10px}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER – SAME AS OTHER PAGES -->
+<header>
+  <div class="nav">
+    <div class="brand">
+      <img src="images/9.png" alt="Krishna Pharmacy">
+      <div>
+        <h1>Krishna Pharmacy</h1>
+        <p>Gharhi Chhatrapati, Firozabad</p>
+      </div>
+    </div>
+    <!-- <div class="actions">
+      <a href="tel:+918433151806" class="abtn call"><i class="fas fa-phone"></i> Call</a>
+      <a href="https://wa.me/918433151806" target="_blank" class="abtn wa"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+    </div> -->
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <h1>Contact Us Anytime</h1>
+    <p>We are here for you 8 AM – 10 PM, every single day. Call, message or visit — we reply fast!</p>
+    <div class="tag">सर्वे भवन्तु सुखिनः, सर्वे सन्तु निरामयाः</div>
+  </div>
+</section>
+
+<!-- MAIN CONTACT OPTIONS -->
+<main>
+  <div class="grid">
+
+    <!-- Call Card -->
+    <div class="card">
+      <div class="icon-big"><i class="fas fa-phone-volume"></i></div>
+      <h3>Call Us</h3>
+      <p style="font-size:26px;font-weight:800;margin:12px 0">+91 84331 51806</p>
+      <p>Instant response during shop hours</p>
+      <a href="tel:+98433151806" class="btn call" class="big-btn">Call Now</a>
+    </div>
+
+    <!-- WhatsApp Card -->
+    <div class="card">
+      <div class="icon-big"><i class="fab fa-whatsapp"></i></div>
+      <h3>WhatsApp Us</h3>
+      <p style="font-size:22px;font-weight:700">+91 84331 51806</p>
+      <p>Send prescription photo or medicine list — we reply in minutes</p>
+      <a href="https://wa.me/918433151806/?text=Namaste%20Krishna%20Pharmacy" target="_blank" class="big-btn" style="background:#22c55e">Open WhatsApp Chat</a>
+    </div>
+
+    <!-- Visit Card -->
+    <div class="card">
+      <div class="icon-big"><i class="fas fa-map-marker-alt"></i></div>
+      <h3>Visit the Store</h3>
+      <p><strong>Krishna Pharmacy</strong><br>
+         Gharhi Chhatrapati,<br>
+         Firozabad, Uttar Pradesh 283203<br><br>
+         <strong>Open:</strong> 8 AM – 10 PM (All 7 days)</p>
+      <!-- <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3559.482349085169!2d78.3462104!3d27.213722!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3974430a26915feb%3A0x7bda405bcfea64bb!2sKrishna%20Pharmacy!5e0!3m2!1sen!2sin!4v1701690000000" target="_blank" class="big-btn" style="background:var(--brand)">Get Directions</iframe> -->
+    </div>
+
+    <!-- Map Card (full width on mobile) -->
+    <div class="card map-card" style="grid-column:1/-1">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3559.482349085169!2d78.3462104!3d27.213722!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3974430a26915feb%3A0x7bda405bcfea64bb!2sKrishna%20Pharmacy!5e0!3m2!1sen!2sin!4v1701690000000"
+        allowfullscreen="" loading="lazy"></iframe>
+    </div>
+
+  </div>
+</main>
+
+<!-- FOOTER – EXACTLY SAME AS OTHER PAGES -->
+ <footer>
+    <div class="foot-inner">
+      <div>
+        <h4 style="color:var(--gold);margin-bottom:8px;">Krishna Pharmacy</h4>
+        <p>Gharhi Chhatrapati, Firozabad<br>Open 8 AM – 10 PM (All 7 Days)</p>
+      </div>
+
+      <div>
+        <h4 style="color:var(--gold);margin-bottom:8px;">Quick Links</h4>
+        <p><a href="index.html" style="color:inherit">Home</a><br><a href="about.html" style="color:inherit">About</a><br><a href="services.html" style="color:inherit">Services</a></p>
+      </div>
+
+      <div>
+        <h4 style="color:var(--gold);margin-bottom:8px;">Contact</h4>
+        <p>Phone: <a href="tel:+918433151806" style="color:inherit">+91 84331 51806</a><br></p>
+      </div>
+
+      <div>
+        <h4 style="color:var(--gold);margin-bottom:8px;">Follow</h4>
+        <p style="opacity:.95"><i class="fab fa-whatsapp"></i> <a href="https://wa.me/918433151806" style="color:inherit">WhatsApp</a></p>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:18px;color:#cbd5e1;">
+      <p>© 2025 Krishna Pharmacy — आपकी सेहत, हमारा धर्म</p>
+      <p style="font-size:13px;opacity:.9">Licensed under Uttar Pradesh State Pharmacy Council</p>
+    </div>
+  </footer>
+
+</body>
+</html>
